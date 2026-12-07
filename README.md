@@ -28,11 +28,17 @@
 
 ### 下载
 
-**[下载 DMG：v0.1.0（macOS arm64，3.5 MB）](https://github.com/Janik7/tauri-lit-dev/releases/latest/download/wenxian-yandu-0.1.0-aarch64.dmg)**
+- **macOS（Apple 芯片 / arm64）· v0.1.0**：[下载 DMG（3.5 MB）](https://github.com/Janik7/tauri-lit-dev/releases/latest/download/wenxian-yandu-0.1.0-aarch64.dmg)
+- **Windows（x64）**：即将提供 — [前往 Releases 页面](https://github.com/Janik7/tauri-lit-dev/releases)（安装包构建完成后在此更新下载直链）
+
+<!-- 预留：Windows 安装包上传后，把上面 Windows 一行替换为
+     - **Windows（x64）· v0.1.0**：[下载安装包（.exe）](https://github.com/Janik7/tauri-lit-dev/releases/latest/download/wenxian-yandu-0.1.0-x64-setup.exe)
+     约定附件名 wenxian-yandu-0.1.0-x64-setup.exe（NSIS 安装包，见 docs/Windows开发指南.md）；
+     附件名必须用 ASCII，GitHub 会过滤中文字符导致直链 404。 -->
 
 其他版本与更新说明见 [Releases 页面](https://github.com/Janik7/tauri-lit-dev/releases)。
 
-本应用为 **macOS 本地桌面应用**（arm64，Apple 芯片），未做开发者签名。
+当前已发布版本为 **macOS（Apple 芯片 / arm64）**，未做开发者签名；Windows 版尚在移植中，详见 [Windows 开发指南](docs/Windows开发指南.md)。
 
 1. 双击打开下载好的 DMG，将「文献研读」拖入 **Applications** 文件夹。
 2. 首次打开若提示「无法验证开发者」：**右键 → 打开**，或在「系统设置 → 隐私与安全性」中放行一次即可。
