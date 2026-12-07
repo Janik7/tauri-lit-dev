@@ -74,18 +74,9 @@ fi
 # ---- 添加「拖到 Applications 文件夹」链接 ----
 ln -s /Applications "$MOUNTPOINT/Applications"
 
-# ---- 附带「项目开发指南」（供他人调整修改）----
-# 1) 放入 .app 资源内（随应用分发）
-GUIDE_SRC="$ROOT/docs/开发者指南.md"
-GUIDE_IN_APP="$MOUNTPOINT/${APP_NAME}.app/Contents/Resources/项目开发指南.md"
-if [[ -f "$GUIDE_SRC" ]]; then
-  cp "$GUIDE_SRC" "$GUIDE_IN_APP" 2>/dev/null || true
-  # 2) 也在 DMG 根目录放一份（Finder 直接可见）
-  cp "$GUIDE_SRC" "$MOUNTPOINT/项目开发指南.md" 2>/dev/null || true
-  echo ">> 已附带项目开发指南到 DMG 与 .app 资源目录"
-else
-  echo ">> 警告：未找到 docs/开发者指南.md，跳过附带文档"
-fi
+# ---- 项目开发指南不再随 DMG 附带 ----
+# 该文档改为在 GitHub Release 中单独提供下载（README「安装与使用」章节附链接），
+# 此处保持 DMG 内容精简，仅包含应用本体与 Applications 快捷方式。
 
 # ---- 收尾：设置图标可见、清理、卸载、压缩 ----
 # AppleScript 美化（图标排版）需要 Finder/Automation 权限，非必要；这里仅设置体积图标，

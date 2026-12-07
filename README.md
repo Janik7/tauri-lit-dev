@@ -30,6 +30,7 @@
 
 - **macOS（Apple 芯片 / arm64）· v0.1.0**：[下载 DMG（3.5 MB）](https://github.com/Janik7/tauri-lit-dev/releases/latest/download/wenxian-yandu-0.1.0-aarch64.dmg)
 - **Windows（x64）**：即将提供 — [前往 Releases 页面](https://github.com/Janik7/tauri-lit-dev/releases)（安装包构建完成后在此更新下载直链）
+- **项目开发指南（.md，供二次开发）**：[下载](https://github.com/Janik7/tauri-lit-dev/releases/latest/download/developer-guide-0.1.0.md)
 
 <!-- 预留：Windows 安装包上传后，把上面 Windows 一行替换为
      - **Windows（x64）· v0.1.0**：[下载安装包（.exe）](https://github.com/Janik7/tauri-lit-dev/releases/latest/download/wenxian-yandu-0.1.0-x64-setup.exe)
