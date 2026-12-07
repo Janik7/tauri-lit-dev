@@ -1,0 +1,30 @@
+# dependencies
+node_modules
+
+# build outputs
+dist
+src-tauri/target
+src-tauri/gen/schemas
+
+# logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editor / IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# local runtime / user data（不纳入版本库）
+literature.db
+literature.db-wal
+literature.db-shm

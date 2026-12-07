@@ -1,0 +1,63 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "文献研读",
+  "version": "0.1.0",
+  "identifier": "com.janik.lit-dev",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "文献研读 · 科研工作台",
+        "width": 1280,
+        "height": 820,
+        "minWidth": 960,
+        "minHeight": 640,
+        "resizable": true,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png"
+    ],
+    "fileAssociations": [
+      {
+        "ext": ["ris"],
+        "name": "RIS 题录文件",
+        "description": "RIS 参考文献题录文件",
+        "mimeType": "application/x-research-info-systems",
+        "role": "Editor",
+        "rank": "Owner"
+      },
+      {
+        "ext": ["enw"],
+        "name": "EndNote 题录文件",
+        "description": "EndNote 参考文献题录文件",
+        "mimeType": "application/x-endnote-refer",
+        "role": "Editor",
+        "rank": "Owner"
+      },
+      {
+        "ext": ["bib"],
+        "name": "BibTeX 题录文件",
+        "description": "BibTeX 参考文献题录文件",
+        "mimeType": "application/x-bibtex-text",
+        "role": "Editor",
+        "rank": "Owner"
+      }
+    ]
+  }
+}
