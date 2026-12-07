@@ -26,9 +26,15 @@
 
 ## 🖥 安装与使用
 
-本应用为 **macOS 本地桌面应用**（arm64，Apple 芯片）。
+### 下载
 
-1. 双击打开 DMG，将「文献研读」拖入 **Applications** 文件夹。
+**[下载 DMG：v0.1.0（macOS arm64，3.5 MB）](https://github.com/Janik7/tauri-lit-dev/releases/latest/download/wenxian-yandu-0.1.0-aarch64.dmg)**
+
+其他版本与更新说明见 [Releases 页面](https://github.com/Janik7/tauri-lit-dev/releases)。
+
+本应用为 **macOS 本地桌面应用**（arm64，Apple 芯片），未做开发者签名。
+
+1. 双击打开下载好的 DMG，将「文献研读」拖入 **Applications** 文件夹。
 2. 首次打开若提示「无法验证开发者」：**右键 → 打开**，或在「系统设置 → 隐私与安全性」中放行一次即可。
 3. 首次启动引导选择「**文献区目录**」——所有数据将保存在这里。
 4. 在概览页点「上传文献文件」，拖入你的 `.ris / .bib / .enw` 题录文件即可开始使用。
